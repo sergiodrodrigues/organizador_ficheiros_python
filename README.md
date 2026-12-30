@@ -30,11 +30,11 @@ Em algumas distribuições Linux, pode ser necessário instalar o pacote `python
 2. Abre um terminal na pasta do projeto.
 3. Executa:
 
-`python organizador\_gui.py`
+`python organizador_ficheiros.py`
 
 #### Em alguns sistemas, o comando pode ser:
 
-`python3 organizador\_gui.py`
+`python3 organizador_ficheiros.py`
 
 - Clica em Escolher pasta.
 
